@@ -16,5 +16,7 @@ Once you have install, Follow below steps.
 1. verify Composer
 
 ``$ cd  ~code/Polymer_Symfony2_BlogApp
+
 ``$ curl -s http://getcomposer.org/installer | php
+
 ``$php composer.phar
